@@ -15,6 +15,7 @@ A growing collection of Generative AI apps, chatbots, and agents built with **Py
 | # | Project | Description |
 | :-: | :--- | :--- |
 | 02 | [LangChain CSV Agent](./02-langchain-csv-agent) | Upload any CSV file and analyze it in plain English using a custom Pandas tool |
+| 05 | [Web Search AI Agent](./05-web-search-agent) | Autonomous web research agent combining DuckDuckGo search and a custom BeautifulSoup scraper tool |
 
 ### RAG & Multi-Agent Systems
 - *Coming soon...*
