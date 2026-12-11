@@ -1,6 +1,6 @@
 # GenAI Projects
 
-A growing collection of Generative AI apps, chatbots, and agents built with **Python**, **Streamlit**, **LangChain**, and the **Google Gemini API**.
+A growing collection of Generative AI apps, chatbots, and agents built with **Python**, **Streamlit**, **LangChain**, the **Google Gemini API**, and **Cloudflare Workers AI**.
 
 ## Projects
 
@@ -17,6 +17,11 @@ A growing collection of Generative AI apps, chatbots, and agents built with **Py
 | 02 | [LangChain CSV Agent](./02-langchain-csv-agent) | Upload any CSV file and analyze it in plain English using a custom Pandas tool |
 | 05 | [Web Search AI Agent](./05-web-search-agent) | Autonomous web research agent combining DuckDuckGo search and a custom BeautifulSoup scraper tool |
 
+### Image & Multimodal
+| # | Project | Description |
+| :-: | :--- | :--- |
+| 06 | [AI Image Generator](./06-ai-image-generator) | Text-to-image Streamlit web app powered by Cloudflare Workers AI (`FLUX.1-schnell`) |
+
 ### RAG & Multi-Agent Systems
 - *Coming soon...*
 
@@ -28,3 +33,20 @@ A growing collection of Generative AI apps, chatbots, and agents built with **Py
    ```bash
    git clone [https://github.com/ShaheenKhan-1/GenAI-project.git](https://github.com/ShaheenKhan-1/GenAI-project.git)
    cd GenAI-project
+   ```
+
+2. **Configure environment variables**
+   Create a `.env` file in the repository root and add the keys required by the project you want to run:
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   CLOUDFLARE_ACCOUNT_ID=your_cloudflare_account_id_here
+   CLOUDFLARE_API_TOKEN=your_cloudflare_api_token_here
+   ```
+
+3. **Install dependencies & run any project**
+   Navigate into a project folder, install its requirements, and launch the Streamlit app (check each folder's `README.md` for the exact filename):
+   ```bash
+   cd 06-ai-image-generator
+   pip install -r requirements.txt
+   streamlit run app.py
+   ```
