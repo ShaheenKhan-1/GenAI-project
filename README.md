@@ -10,7 +10,7 @@ A growing collection of Generative AI apps, chatbots, and agents built with **Py
 | 01 | [Professor Gemini](./01-professor-gemini) | Interactive concept explainer powered by the Gemini API & Streamlit |
 | 03 | [LangChain Chatbot](./03-langchain-chatbot) | Conversational chatbot with session memory, custom personas, and reset controls |
 | 04 | [LangChain LCEL Web App](./04-langchain-lcel-webapp) | Role-based prompt assistant built with LangChain LCEL (`PromptTemplate` + `StrOutputParser`) |
-| 08 | [Minimal AI Chatbot](./08-streamlit-ai-chatbot) | Lightweight ChatGPT-style chatbot with multi-turn memory in under 100 lines of Python |
+| 08 | [Minimal AI Chatbot](./08-streamlit-ai-chatbot) | Lightweight ChatGPT-style chatbot with multi-turn memory |
 
 ### AI Agents
 | # | Project | Description |
