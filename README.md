@@ -11,6 +11,7 @@ A growing collection of Generative AI apps, chatbots, and agents built with **Py
 | 03 | [LangChain Chatbot](./03-langchain-chatbot) | Conversational chatbot with session memory, custom personas, and reset controls |
 | 04 | [LangChain LCEL Web App](./04-langchain-lcel-webapp) | Role-based prompt assistant built with LangChain LCEL (`PromptTemplate` + `StrOutputParser`) |
 | 08 | [Minimal AI Chatbot](./08-streamlit-ai-chatbot) | Lightweight ChatGPT-style chatbot with multi-turn memory |
+| 09 | [AI Recipe Generator](./09-ai-recipe-generator) | Generate custom step-by-step recipes from available ingredients using LangChain LCEL & Gemini |
 
 ### AI Agents
 | # | Project | Description |
