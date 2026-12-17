@@ -28,7 +28,10 @@ A growing collection of Generative AI apps, chatbots, and agents built with **Py
 | 11 | [Native Multimodal PDF Chatbot](./11-native-pdf-chatbot) | Chat with PDFs (text, charts, tables, scans) using Gemini's native Files API without RAG |
 
 ### RAG & Multi-Agent Systems
-- *Coming soon...*
+| # | Project | Description |
+| :---: | :--- | :--- |
+| 12 | [RAG PDF Chatbot](./12-rag-pdf-chatbot) | Chat with any PDF using Gemini embeddings, FAISS vector search, and page-level source citations |
+
 
 ---
 
