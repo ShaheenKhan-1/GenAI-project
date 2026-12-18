@@ -31,6 +31,7 @@ A growing collection of Generative AI apps, chatbots, and agents built with **Py
 | # | Project | Description |
 | :---: | :--- | :--- |
 | 12 | [RAG PDF Chatbot](./12-rag-pdf-chatbot) | Chat with any PDF using Gemini embeddings, FAISS vector search, and page-level source citations |
+| 13 | [Tool-Calling AI News Agent](./13-tool-calling-news-agent) | Gemini automatic function-calling agent that answers general questions directly or fetches live news via RSS |
 
 
 ---
