@@ -26,6 +26,7 @@ A growing collection of Generative AI apps, chatbots, and agents built with **Py
 | :-: | :--- | :--- |
 | 06 | [AI Image Generator](./06-ai-image-generator) | Text-to-image Streamlit web app powered by Cloudflare Workers AI (`FLUX.1-schnell`) |
 | 11 | [Native Multimodal PDF Chatbot](./11-native-pdf-chatbot) | Chat with PDFs (text, charts, tables, scans) using Gemini's native Files API without RAG |
+| 14 | [AI Speech-to-Text App](./14-speech-to-text-app) | Record voice in the browser and transcribe it to downloadable text using Gemini native audio |
 
 ### RAG & Multi-Agent Systems
 | # | Project | Description |
