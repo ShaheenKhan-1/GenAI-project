@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+pandas
+matplotlib
+tabulate
+langchain-experimental
+langchain-google-genai>=4.0.0
