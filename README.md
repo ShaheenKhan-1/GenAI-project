@@ -13,6 +13,7 @@ A growing collection of Generative AI apps, chatbots, and agents built with **Py
 | 08 | [Minimal AI Chatbot](./08-streamlit-ai-chatbot) | Lightweight ChatGPT-style chatbot with multi-turn memory |
 | 09 | [AI Recipe Generator](./09-ai-recipe-generator) | Generate custom step-by-step recipes from available ingredients using LangChain LCEL & Gemini |
 | 10 | [AI Text Summarizer](./10-ai-text-summarizer) | Summarize pasted text or `.txt`/`.md` files with style/length controls and compression metrics |
+| 16 | [AI Resume Writer](./16-ai-resume-writer) | LangChain LCEL + Gemini app that turns plain-text background details into a downloadable ATS-friendly resume |
 
 ### AI Agents
 | # | Project | Description |
