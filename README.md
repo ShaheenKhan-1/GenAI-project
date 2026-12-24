@@ -37,6 +37,7 @@ A growing collection of Generative AI apps, chatbots, and agents built with **Py
 | 13 | [Tool-Calling AI News Agent](./13-tool-calling-news-agent) | Gemini automatic function-calling agent that answers general questions directly or fetches live news via RSS |
 | 15 | [Pandas DataFrame Agent](./15-pandas-dataframe-agent) | LangChain + Gemini DataFrame agent that answers data questions and renders Matplotlib charts in Streamlit |
 | 18 | [Text Chunking Visualizer](./18-text-chunking-visualizer) | Interactive Streamlit app to split `.txt`/`.md` files or text with live chunk size, overlap, and keyword filtering |
+| 19 | [Semantic Product Search](./19-semantic-product-search) | Semantic search engine over a product catalog or custom CSV using Gemini Embeddings and FAISS |
 
 ---
 
