@@ -2,7 +2,7 @@
 
 # Generative AI & LLM Engineering Portfolio
 
-**A collection of 21 hands-on Generative AI apps, multimodal tools, RAG pipelines, autonomous agents, and a FastAPI REST backend built with Python, Google Gemini, LangChain, Streamlit, and Cloudflare Workers AI.**
+**A collection of 22 hands-on Generative AI apps, multimodal tools, RAG pipelines, autonomous agents, and FastAPI backends built with Python, Google Gemini, LangChain, Streamlit, and Cloudflare Workers AI.**
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Google Gemini](https://img.shields.io/badge/Google_Gemini-API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
@@ -31,7 +31,7 @@ Level 5: Production Backends    ──► FastAPI REST microservice, Pydantic va
 ---
 
 ## Featured Projects
-
+* **[22 - Full-Stack AI Studio](./22-fullstack-ai-studio)** — Decoupled `Streamlit` client + `FastAPI` backend with zero API keys on the frontend, Pydantic bounds validation, and a live HTTP/JSON inspector.
 * **[21 - FastAPI Gemini REST API](./21-fastapi-gemini-rest-api)** — Production-style REST backend wrapping Google Gemini with Pydantic schema validation, HTTP error handling, and interactive Swagger UI (`/docs`).
 * **[12 - RAG PDF Chatbot](./12-rag-pdf-chatbot)** — End-to-end Retrieval-Augmented Generation over any PDF using Gemini embeddings, FAISS vector search, and page-level source citations.
 * **[15 - Pandas DataFrame Agent](./15-pandas-dataframe-agent)** — LangChain + Gemini data agent that answers natural-language questions and renders Matplotlib charts inside Streamlit.
@@ -42,10 +42,11 @@ Level 5: Production Backends    ──► FastAPI REST microservice, Pydantic va
 
 ## Project Directory
 
-### 1. Backend APIs
+### 1. Backend APIs & Full-Stack Architecture
 | # | Project | Description | Key Stack |
 | :-: | :--- | :--- | :--- |
 | 21 | [FastAPI Gemini REST API](./21-fastapi-gemini-rest-api) | REST backend exposing validated `GET` and `POST` Gemini endpoints with auto-generated Swagger UI (`/docs`) | FastAPI, Uvicorn, Pydantic |
+| 22 | [Full-Stack AI Studio](./22-fullstack-ai-studio) | Decoupled FastAPI backend + Streamlit client with persona switching, temperature validation, and JSON inspector | FastAPI, Streamlit, Requests |
 
 ### 2. RAG, Vector Search & Multi-Agent Systems
 | # | Project | Description | Key Stack |
@@ -115,19 +116,32 @@ streamlit run app.py
 </details>
 
 <details>
-<summary><b>FastAPI Backend (Project 21)</b></summary>
+<summary><b>FastAPI & Full-Stack Apps (Projects 21–22)</b></summary>
 
+**Project 21 (Backend only):**
 ```bash
 cd 21-fastapi-gemini-rest-api
 pip install -r requirements.txt
 uvicorn fastapi_gemini_api:app --reload
 ```
 Open `http://127.0.0.1:8000/docs` to test endpoints in Swagger UI.
+
+**Project 22 (Backend + Frontend in 2 terminals):**
+```bash
+# Terminal 1 — FastAPI Backend
+cd 22-fullstack-ai-studio
+pip install -r requirements.txt
+uvicorn backend_api:app --reload
+
+# Terminal 2 — Streamlit Frontend
+cd 22-fullstack-ai-studio
+streamlit run frontend_app.py
+```
 </details>
 
 ---
 
 ## Future Roadmap
-- [ ] Build a decoupled full-stack AI app (FastAPI backend + Streamlit/React frontend)
+- [x] Build a decoupled full-stack AI app (FastAPI backend + Streamlit frontend)
 - [ ] Add conversation history persistence with SQLite
 - [ ] Containerize backend services with Docker
