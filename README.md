@@ -46,7 +46,7 @@ Level 5: Production Backends    ──► FastAPI REST microservice, Pydantic va
 | # | Project | Description | Key Stack |
 | :-: | :--- | :--- | :--- |
 | 21 | [FastAPI Gemini REST API](./21-fastapi-gemini-rest-api) | REST backend exposing validated `GET` and `POST` Gemini endpoints with auto-generated Swagger UI (`/docs`) | FastAPI, Uvicorn, Pydantic |
-| 22 | [Full-Stack AI Studio](./22-fullstack-ai-studio) | Decoupled FastAPI backend + Streamlit client with persona switching, temperature validation, and JSON inspector | FastAPI, Streamlit, Requests |
+| 22 | [Full-Stack AI Studio](./22-fullstack-ai-studio) | Decoupled FastAPI backend + Streamlit client with SQLite multi-session persistence, personas, temperature validation, and JSON inspector | FastAPI, SQLite, Streamlit |
 
 ### 2. RAG, Vector Search & Multi-Agent Systems
 | # | Project | Description | Key Stack |
@@ -143,5 +143,5 @@ streamlit run frontend_app.py
 
 ## Future Roadmap
 - [x] Build a decoupled full-stack AI app (FastAPI backend + Streamlit frontend)
-- [ ] Add conversation history persistence with SQLite
+- [x] Add conversation history persistence with SQLite
 - [ ] Containerize backend services with Docker
