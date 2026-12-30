@@ -1,7 +1,14 @@
+# Environment & secrets
 .env
+.streamlit/secrets.toml
+
+# Editor & Python cache
 .vscode/
 __pycache__/
 *.py[cod]
 .venv/
-.streamlit/secrets.toml
 *.db
+
+# Local PDFs & generated summaries
+*.pdf
+*.summary.md

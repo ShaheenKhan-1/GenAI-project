@@ -2,7 +2,7 @@
 
 # Generative AI & LLM Engineering Portfolio
 
-**21 hands-on Generative AI applications spanning prompt engineering, multimodal tools, autonomous agents, RAG pipelines, and a FastAPI REST backend built with Python, Google Gemini, LangChain, Streamlit, and Cloudflare Workers AI.**
+**22 hands-on Generative AI applications spanning prompt engineering, multimodal tools, autonomous agents, RAG pipelines, CLI utilities, and a FastAPI REST backend built with Python, Google Gemini, LangChain, Streamlit, and Cloudflare Workers AI.**
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Google Gemini](https://img.shields.io/badge/Google_Gemini-API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
@@ -22,7 +22,7 @@ Every numbered directory is a self-contained application with its own `requireme
 
 ```text
 Level 1: Prompting & LCEL       ──► Prompt templates, session memory, streaming, structured writers
-Level 2: Multimodal AI          ──► Text-to-image (FLUX.1), native PDF vision, browser speech-to-text
+Level 2: Multimodal AI          ──► Text-to-image (FLUX.1), PDF text + figure analysis, browser speech-to-text
 Level 3: Autonomous Agents      ──► DuckDuckGo + BeautifulSoup tools, RSS function calling, Pandas agents
 Level 4: RAG & Vector Search    ──► Text chunking, Gemini embeddings, FAISS semantic search & citations
 Level 5: Production Backends    ──► FastAPI REST microservice, Pydantic validation, Swagger UI docs
@@ -36,6 +36,7 @@ Level 5: Production Backends    ──► FastAPI REST microservice, Pydantic va
 
 | Project | What Makes It Stand Out |
 | :--- | :--- |
+| **[22 - Research Paper Summarizer](./22-research-paper-summarizer)** | Multimodal CLI pipeline that extracts PDF text and figures in memory, chunks long papers, analyzes charts with Gemini Vision, and exports structured Markdown reports with automatic model fallback. |
 | **[21 - FastAPI Gemini REST API](./21-fastapi-gemini-rest-api)** | Standalone REST microservice wrapping Google Gemini with Pydantic request validation, structured HTTP error handling, and interactive Swagger UI (`/docs`). |
 | **[12 - RAG PDF Chatbot](./12-rag-pdf-chatbot)** | End-to-end Retrieval-Augmented Generation over arbitrary PDFs using Gemini embeddings, FAISS similarity search, and page-level source citations. |
 | **[15 - Pandas DataFrame Agent](./15-pandas-dataframe-agent)** | Autonomous LangChain + Gemini data analyst that answers natural-language questions and renders Matplotlib visualizations inside Streamlit. |
@@ -70,6 +71,7 @@ Level 5: Production Backends    ──► FastAPI REST microservice, Pydantic va
 ### 4. Multimodal & Image Applications
 | # | Project | Description | Core Stack |
 | :-: | :--- | :--- | :--- |
+| 22 | [Research Paper Summarizer](./22-research-paper-summarizer) | CLI tool that extracts PDF text and figures, summarizes overlapping chunks, analyzes diagrams, and exports a structured `.md` report with retry/fallback handling | Google GenAI, PyMuPDF, Pillow |
 | 14 | [AI Speech-to-Text App](./14-speech-to-text-app) | Record voice directly in the browser and transcribe it to downloadable text using Gemini native audio | Gemini Audio, Streamlit |
 | 11 | [Native Multimodal PDF Chatbot](./11-native-pdf-chatbot) | Chat with PDFs (text, charts, tables, scans) using Gemini's native Files API without a RAG pipeline | Gemini Files API, Streamlit |
 | 06 | [AI Image Generator](./06-ai-image-generator) | Text-to-image Streamlit web app powered by Cloudflare Workers AI (`FLUX.1-schnell`) | Cloudflare Workers AI, Streamlit |
@@ -127,4 +129,14 @@ pip install -r requirements.txt
 uvicorn fastapi_gemini_api:app --reload
 ```
 Open `http://127.0.0.1:8000/docs` to test endpoints in Swagger UI.
+</details>
+
+<details>
+<summary><b>CLI Tools (Project 22)</b></summary>
+
+```bash
+cd 22-research-paper-summarizer
+pip install -r requirements.txt
+python summarizer.py "path/to/paper.pdf"
+```
 </details>
